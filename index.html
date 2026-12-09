@@ -293,6 +293,15 @@ const D=[
  ["沁涼冰沙","經典綠豆沙 65起|綠豆沙牛奶 80起|特調梅子冰沙 80起|火龍果冰沙 90起|巧克力卡滋冰沙 90起|香蕉巧克力奶昔 125起"],
  ["養樂多系列","養樂多綠茶 70起|百香養樂多2.0 75起|檸檬養樂多2.0 75起|芭樂養樂多 90起|火龍果養樂多 90起"]],
  hl:"錫蘭紅茶 40起|珍珠奶茶 65起|芭樂檸檬 85|經典綠豆沙 65起"},
+{n:"一沐日 台北大直店",ty:"手搖飲",t:"台灣茶・牡丹紅柚・粉粿鮮奶茶",a:"大直街61號1樓",ll:[25.0834784, 121.5464682],h:"10:00-21:00",gv:1,ms:"一沐日官網「台北大直店」飲品資訊（2026-12，2026-12-01 開幕）；營業時間來自 Google 地圖",n2:"官網台北大直店菜單價；冰飲 660ml、熱飲 600ml。標「正常／半糖」的只能選這兩種甜度。買十送一；另有 4 公升茶桶 300–500 元",
+  m:[["原味茶","輕香烏龍綠 45|糯米香茶 45|島韻紅茶 40|炭培烏龍 40|油切蕎麥茶（無咖啡因） 40|手採高山青 40"],
+  ["風味茶","牡丹紅柚（固定糖度） 70|粉粿牡丹紅柚（固定糖度） 85|牡丹高山青（正常／半糖） 60|牡丹蕎麥茶（正常／半糖，無咖啡因） 60|粉粿牡丹檸檬（正常／半糖） 70|酸梅湯烏龍綠（甜度冰量固定） 65|輕檸烏龍綠 65|糯香檸檬茶 65|粉粿桂花檸檬（正常／半糖） 70|粉粿黑糖檸檬（正常／半糖） 70|荔枝烏龍 60|荔枝蘆薈（甜度冰量固定） 65|檸檬紅茶 60|檸檬高山青 60|桂花蕎麥茶（正常／半糖，無咖啡因） 60|虎米Q桃 90|虎蜜荔枝 90"],
+  ["奶茶","烏龍綠奶茶 60|糯香奶茶 60|粉粿黑糖奶茶（正常／半糖） 70|黃金蕎麥奶茶（無咖啡因） 55|逮丸奶茶 75|極黑芝麻奶茶 70|島韻紅奶茶 55|烏龍奶茶 55|高山青奶茶 55|嫩仙草奶茶 65"],
+  ["芝士奶蓋","奶蓋烏龍綠 75|奶蓋糯香茶 75|奶蓋島韻紅 70|奶蓋烏龍茶 70|奶蓋蕎麥茶（無咖啡因） 70|奶蓋高山青 70"],
+  ["鮮奶茶","烏龍綠鮮奶茶 80|糯香鮮奶茶 80|蕎麥鮮奶茶（無咖啡因） 75|烏龍鮮奶茶 75|島韻紅鮮奶茶 75|極黑芝麻鮮奶茶 85|粉粿黑糖鮮奶茶（正常／半糖） 85|高山青鮮奶茶 75"],
+  ["冬瓜茶","冬瓜紅茶 50|冬瓜青茶 50|冬瓜檸檬（無咖啡因） 55|冬瓜仙草蜜（冰量固定） 55|冬瓜蕎麥茶（無咖啡因） 50|冬瓜烏龍茶 50"],
+  ["加料","招牌粉粿 15|草仔粿 15|雙粉（粉粿＋粉圓） 15|琥珀粉圓 10|蘆薈 15|嫩仙草 10"]],
+  hl:"牡丹紅柚（固定糖度） 70|粉粿黑糖鮮奶茶（正常／半糖） 85|輕香烏龍綠 45"},
 {n:"50嵐 大直北安店",ty:"手搖飲",t:"手搖飲",a:"北安路571-3號",ll:[25.0811707, 121.5484051],h:"10:00-22:00",gv:1,ms:"foodpanda 菜單",n2:"價格為外送平台顯示，「起」為中杯起價，店內價可能略有不同",
  m:[["人氣精選","波霸奶茶 55|珍珠奶茶 55|奶綠 55|阿華田 55|養樂多綠 55|紅茶拿鐵 65"],
  ["找好茶","阿薩姆紅茶 40起|茉莉綠茶 40起|四季春青茶 40起|黃金烏龍 40起|8冰綠 55起|檸檬綠 55起|梅綠 55起|桔子綠 55起|旺來紅／綠／青 55起|柚子紅／綠／青／烏龍 55起|檸檬紅 55起|麵茶紅／綠／青／烏 55起"],
@@ -823,7 +832,7 @@ const D=[
 const FOOD_TYPES=["全部","麵食","飯・簡餐","小吃・早餐","速食","義式・西餐","日韓・異國","火鍋","咖啡・甜點","豆花・冰品"];
 
 /* 語言（中文／English）：介面、類型與店家簡述有英文；菜單品項與店名維持原文 */
-const LAST_UPDATED="2026/12/09 15:22";
+const LAST_UPDATED="2026/12/09 15:27";
 let lang="zh";
 try{const v=localStorage.getItem("lang");if(v==="en"||v==="zh"||v==="ja")lang=v}catch(e){}
 const TYPE_JA={"全部":"すべて","麵食":"麺類","飯・簡餐":"ご飯・定食","小吃・早餐":"軽食・朝食","速食":"ファストフード","義式・西餐":"洋食・イタリアン","日韓・異國":"日韓・各国料理","火鍋":"火鍋","咖啡・甜點":"カフェ・スイーツ","豆花・冰品":"豆花・氷菓","手搖飲":"ドリンク"};
@@ -1034,6 +1043,10 @@ Object.assign(EN_I,{"美式黑咖啡（中杯）":"Americano (M)","咖啡拿鐵�
 Object.assign(EN_C,{"咖啡":"Coffee","茶飲":"Tea","蛋撻（6入盒裝）":"Egg tarts (box of 6)","湯麵":"Noodle soups","乾麵":"Dry noodles","飯":"Rice","湯":"Soups","小菜":"Side dishes","羹・飯（飯／麵／板條／米粉可選）":"Thick soups & rice (with rice, noodles, flat noodles or rice vermicelli)","麵（乾或湯）":"Noodles (dry or soup)","涼麵":"Cold noodles","包子":"Steamed buns","饅頭":"Mantou","定食":"Set meals","烏龍麵":"Udon","烏龍麵套餐":"Udon combos","單品":"À la carte","麵":"Noodles","包子・饅頭":"Buns & mantou","蒸餃・酥餅・粽":"Dumplings, pastries & zongzi","麵（可換冬粉）":"Noodles (glass noodles available)","冷凍外帶":"Frozen to go","湯品":"Soups","燒臘飯":"Roast meat rice","丼飯・拌麵":"Rice bowls & dry noodles","加點・小菜":"Add-ons & sides","飲品":"Drinks","鍋底":"Soup bases","單點":"À la carte","套餐便當（附三樣菜）":"Bento sets (with 3 sides)","單點主菜":"Main dishes à la carte"});
 Object.assign(EN_N,{"價格為連鎖店公告價（2026 年 1 月調價後），各門市可能略有不同":"Chain list prices (after the January 2026 price change); branches may differ slightly","價格為外送平台所列，可能偏高，實際以店內為準":"Prices are from delivery platforms and may be higher; check in store","創始店同價位買十送一":"At this original store, buy 10 of the same price and get 1 free","麵條皆可更換；餛飩麵小碗 6 顆、大碗 8 顆":"Noodle type can be swapped; wonton noodles come with 6 (small) or 8 (large) wontons","辣度可選：微微辣、微辣、小辣、中辣、大辣、特辣":"Spice levels: extra mild, mild, slightly hot, medium, hot, extra hot"});
 Object.assign(EN_T,{"路易莎咖啡 大直門市":"Coffee chain: coffee, lattes and milk tea","安德斯葡式蛋撻 總店":"Portuguese egg tarts (boxes of 6)","素食書香麵":"Vegetarian noodle soups, dry noodles and rice","孔子饅頭 大直創始店":"Sourdough steamed buns and mantou","一風味":"Japanese-style set meals, udon and grilled dishes","祥方麵店":"Plain noodles, wonton noodles and sliced side dishes","合家北安素食點心坊":"Vegetarian buns, dumplings, pastries and noodles","北安專業涼麵":"Cold noodles with miso or seaweed soup","裕濠小館 大直總店":"Cantonese roast meat rice: char siu, roast pork, duck","烏麥烏龍麵 Umai Udon":"Japanese udon: sukiyaki beef, tonkotsu and more","鼎上鮮涮涮屋":"Order one hot pot and enjoy the unlimited vegetable, hot pot ingredient and drink bar","欽豪自助餐":"Bento and buffet-style meals (freshly fried mains)"});
+Object.assign(EN_T,{"一沐日 台北大直店":"Taiwanese tea, peony grapefruit tea, fen guo milk tea"});
+Object.assign(EN_I,{"輕香烏龍綠":"Light oolong green tea","糯米香茶":"Glutinous rice fragrance tea","島韻紅茶":"Island black tea","炭培烏龍":"Charcoal-roasted oolong","油切蕎麥茶（無咖啡因）":"Buckwheat tea (caffeine-free)","手採高山青":"Hand-picked high mountain green tea","牡丹紅柚（固定糖度）":"Peony red grapefruit tea (fixed sweetness)","粉粿牡丹紅柚（固定糖度）":"Peony red grapefruit with fen guo jelly (fixed sweetness)","牡丹高山青（正常／半糖）":"Peony high mountain green tea (regular/half sugar)","牡丹蕎麥茶（正常／半糖，無咖啡因）":"Peony buckwheat tea (regular/half sugar, caffeine-free)","粉粿牡丹檸檬（正常／半糖）":"Peony lemon with fen guo jelly (regular/half sugar)","酸梅湯烏龍綠（甜度冰量固定）":"Sour plum oolong green tea (fixed sweetness & ice)","輕檸烏龍綠":"Lemon oolong green tea","糯香檸檬茶":"Glutinous rice fragrance lemon tea","粉粿桂花檸檬（正常／半糖）":"Osmanthus lemon with fen guo jelly (regular/half sugar)","粉粿黑糖檸檬（正常／半糖）":"Brown sugar lemon with fen guo jelly (regular/half sugar)","荔枝烏龍":"Lychee oolong","荔枝蘆薈（甜度冰量固定）":"Lychee aloe (fixed sweetness & ice)","檸檬紅茶":"Lemon black tea","檸檬高山青":"Lemon high mountain green tea","桂花蕎麥茶（正常／半糖，無咖啡因）":"Osmanthus buckwheat tea (regular/half sugar, caffeine-free)","虎米Q桃":"Tiger rice chewy peach","虎蜜荔枝":"Tiger honey lychee","烏龍綠奶茶":"Oolong green milk tea","糯香奶茶":"Glutinous rice fragrance milk tea","粉粿黑糖奶茶（正常／半糖）":"Brown sugar milk tea with fen guo jelly (regular/half sugar)","黃金蕎麥奶茶（無咖啡因）":"Golden buckwheat milk tea (caffeine-free)","逮丸奶茶":"Dai-wan milk tea (with tapioca)","極黑芝麻奶茶":"Black sesame milk tea","島韻紅奶茶":"Island black milk tea","烏龍奶茶":"Oolong milk tea","高山青奶茶":"High mountain green milk tea","嫩仙草奶茶":"Grass jelly milk tea","奶蓋烏龍綠":"Cheese foam oolong green tea","奶蓋糯香茶":"Cheese foam glutinous rice fragrance tea","奶蓋島韻紅":"Cheese foam island black tea","奶蓋烏龍茶":"Cheese foam oolong tea","奶蓋蕎麥茶（無咖啡因）":"Cheese foam buckwheat tea (caffeine-free)","奶蓋高山青":"Cheese foam high mountain green tea","烏龍綠鮮奶茶":"Oolong green fresh milk tea","糯香鮮奶茶":"Glutinous rice fragrance fresh milk tea","蕎麥鮮奶茶（無咖啡因）":"Buckwheat fresh milk tea (caffeine-free)","烏龍鮮奶茶":"Oolong fresh milk tea","島韻紅鮮奶茶":"Island black fresh milk tea","極黑芝麻鮮奶茶":"Black sesame fresh milk tea","粉粿黑糖鮮奶茶（正常／半糖）":"Brown sugar fresh milk tea with fen guo jelly (regular/half sugar)","高山青鮮奶茶":"High mountain green fresh milk tea","冬瓜紅茶":"Winter melon black tea","冬瓜青茶":"Winter melon green tea","冬瓜檸檬（無咖啡因）":"Winter melon lemon (caffeine-free)","冬瓜仙草蜜（冰量固定）":"Winter melon grass jelly honey (fixed ice)","冬瓜蕎麥茶（無咖啡因）":"Winter melon buckwheat tea (caffeine-free)","冬瓜烏龍茶":"Winter melon oolong tea","招牌粉粿":"Signature fen guo jelly","草仔粿":"Mugwort rice cake","雙粉（粉粿＋粉圓）":"Fen guo + tapioca","琥珀粉圓":"Amber tapioca pearls","蘆薈":"Aloe","嫩仙草":"Grass jelly"});
+Object.assign(EN_C,{"原味茶":"Pure teas","風味茶":"Flavored teas","奶茶":"Milk tea","芝士奶蓋":"Cheese foam teas","鮮奶茶":"Fresh milk tea","冬瓜茶":"Winter melon teas","加料":"Toppings"});
+Object.assign(EN_N,{"官網台北大直店菜單價；冰飲 660ml、熱飲 600ml。標「正常／半糖」的只能選這兩種甜度。買十送一；另有 4 公升茶桶 300–500 元":"Official menu prices for this branch; iced 660 ml, hot 600 ml. Items marked “regular/half sugar” only come in those two sweetness levels. Buy 10, get 1 free. 4-liter tea jugs are also available (NT$300–500)"});
 Object.assign(EN_T,{"好奇豆花":"Tofu pudding, grass jelly milk pudding, snow ice"});
 Object.assign(EN_T,{"黃金地瓜球 大直店":"Freshly fried vegetarian sweet potato balls"});
 Object.assign(EN_N,{"Google 地圖尚未收錄這家店；位置在頂好早餐旁，價格之後補上":"Not on Google Maps yet; it’s next to 頂好早餐. Prices coming soon"});
@@ -1060,6 +1073,10 @@ Object.assign(JA_N,{"價格為連鎖店公告價（2026 年 1 月調價後），
 Object.assign(JA_T,{"路易莎咖啡 大直門市":"コーヒーチェーン・ラテ・ミルクティー","安德斯葡式蛋撻 總店":"エッグタルト（6個入り）","素食書香麵":"精進料理の汁麺・汁なし麺・ご飯","孔子饅頭 大直創始店":"老麺の包子・饅頭","一風味":"和風定食・うどん・焼き物","祥方麵店":"陽春麺・ワンタン麺・切り物","合家北安素食點心坊":"精進まん・蒸し餃子・パイ・麺","北安專業涼麵":"冷やし麺・味噌汁・海苔スープ","裕濠小館 大直總店":"香港式ロースト飯・チャーシュー・焼肉・ダック","烏麥烏龍麵 Umai Udon":"うどん・すき焼き牛・豚骨","鼎上鮮涮涮屋":"鍋を1つ注文すると野菜・具材・ドリンクのセルフバーが食べ放題","欽豪自助餐":"弁当・セルフ式惣菜（揚げたてメイン）"});
 Object.assign(JA_T,{"黃金地瓜球 大直店":"揚げたての精進さつまいもボール"});
 Object.assign(JA_N,{"Google 地圖尚未收錄這家店；位置在頂好早餐旁，價格之後補上":"Googleマップ未掲載。頂好早餐の隣にあります。価格は近日追加"});
+Object.assign(JA_T,{"一沐日 台北大直店":"台湾茶・牡丹グレープフルーツ・粉粿ミルクティー"});
+Object.assign(JA_I,{"輕香烏龍綠":"軽やか烏龍緑茶","糯米香茶":"もち米香茶","島韻紅茶":"島韻紅茶（ブラックティー）","炭培烏龍":"炭焙烏龍茶","油切蕎麥茶（無咖啡因）":"そば茶（カフェインレス）","手採高山青":"手摘み高山青茶","牡丹紅柚（固定糖度）":"牡丹ルビーグレープフルーツ（甘さ固定）","粉粿牡丹紅柚（固定糖度）":"粉粿入り牡丹ルビーグレープフルーツ（甘さ固定）","牡丹高山青（正常／半糖）":"牡丹高山青茶（普通／半糖）","牡丹蕎麥茶（正常／半糖，無咖啡因）":"牡丹そば茶（普通／半糖・カフェインレス）","粉粿牡丹檸檬（正常／半糖）":"粉粿入り牡丹レモン（普通／半糖）","酸梅湯烏龍綠（甜度冰量固定）":"酸梅湯烏龍緑茶（甘さ・氷固定）","輕檸烏龍綠":"レモン烏龍緑茶","糯香檸檬茶":"もち米香レモンティー","粉粿桂花檸檬（正常／半糖）":"粉粿入り金木犀レモン（普通／半糖）","粉粿黑糖檸檬（正常／半糖）":"粉粿入り黒糖レモン（普通／半糖）","荔枝烏龍":"ライチ烏龍茶","荔枝蘆薈（甜度冰量固定）":"ライチアロエ（甘さ・氷固定）","檸檬紅茶":"レモン紅茶","檸檬高山青":"レモン高山青茶","桂花蕎麥茶（正常／半糖，無咖啡因）":"金木犀そば茶（普通／半糖・カフェインレス）","虎米Q桃":"虎米Qピーチ","虎蜜荔枝":"虎蜜ライチ","烏龍綠奶茶":"烏龍緑ミルクティー","糯香奶茶":"もち米香ミルクティー","粉粿黑糖奶茶（正常／半糖）":"粉粿入り黒糖ミルクティー（普通／半糖）","黃金蕎麥奶茶（無咖啡因）":"黄金そば茶ミルクティー（カフェインレス）","逮丸奶茶":"逮丸ミルクティー（タピオカ入り）","極黑芝麻奶茶":"黒ごまミルクティー","島韻紅奶茶":"島韻紅ミルクティー","烏龍奶茶":"烏龍ミルクティー","高山青奶茶":"高山青ミルクティー","嫩仙草奶茶":"仙草ゼリーミルクティー","奶蓋烏龍綠":"チーズフォーム烏龍緑茶","奶蓋糯香茶":"チーズフォームもち米香茶","奶蓋島韻紅":"チーズフォーム島韻紅茶","奶蓋烏龍茶":"チーズフォーム烏龍茶","奶蓋蕎麥茶（無咖啡因）":"チーズフォームそば茶（カフェインレス）","奶蓋高山青":"チーズフォーム高山青茶","烏龍綠鮮奶茶":"烏龍緑ミルクティー（生乳）","糯香鮮奶茶":"もち米香ミルクティー（生乳）","蕎麥鮮奶茶（無咖啡因）":"そば茶ミルクティー（生乳・カフェインレス）","烏龍鮮奶茶":"烏龍ミルクティー（生乳）","島韻紅鮮奶茶":"島韻紅ミルクティー（生乳）","極黑芝麻鮮奶茶":"黒ごまミルクティー（生乳）","粉粿黑糖鮮奶茶（正常／半糖）":"粉粿入り黒糖ミルクティー（生乳・普通／半糖）","高山青鮮奶茶":"高山青ミルクティー（生乳）","冬瓜紅茶":"冬瓜紅茶","冬瓜青茶":"冬瓜青茶","冬瓜檸檬（無咖啡因）":"冬瓜レモン（カフェインレス）","冬瓜仙草蜜（冰量固定）":"冬瓜仙草蜜（氷固定）","冬瓜蕎麥茶（無咖啡因）":"冬瓜そば茶（カフェインレス）","冬瓜烏龍茶":"冬瓜烏龍茶","招牌粉粿":"看板粉粿（フェングォ）","草仔粿":"よもぎ餅","雙粉（粉粿＋粉圓）":"ダブル（粉粿＋タピオカ）","琥珀粉圓":"琥珀タピオカ","蘆薈":"アロエ","嫩仙草":"仙草ゼリー"});
+Object.assign(JA_C,{"原味茶":"ストレートティー","風味茶":"フレーバーティー","奶茶":"ミルクティー","芝士奶蓋":"チーズフォームティー","鮮奶茶":"生乳ミルクティー","冬瓜茶":"冬瓜茶","加料":"トッピング"});
+Object.assign(JA_N,{"官網台北大直店菜單價；冰飲 660ml、熱飲 600ml。標「正常／半糖」的只能選這兩種甜度。買十送一；另有 4 公升茶桶 300–500 元":"公式サイトの台北大直店メニュー価格。アイス 660ml、ホット 600ml。「普通／半糖」表記のドリンクは甘さをこの2種類からのみ選べます。10杯買うと1杯無料。4リットルのティーボトル（300〜500元）もあります"});
 const DICT={en:{I:EN_I,C:EN_C,N:EN_N,T:EN_T,TY:TYPE_EN,PAL:PAL_EN},ja:{I:JA_I,C:JA_C,N:JA_N,T:JA_T,TY:TYPE_JA,PAL:PAL_JA}};
 const nameText=x=>{const d=DICT[lang];return d&&d.I[x.n]?x.n+" "+d.I[x.n]:x.n};
 const catL=c=>{const d=DICT[lang];return d&&d.C[c]?d.C[c]:c};
@@ -1340,7 +1357,7 @@ $("langsel").onchange=e=>{lang=e.target.value;try{localStorage.setItem("lang",la
 applyLang();
 
 /* PWA：離線使用與自動更新。version.json 由 stamp.js 產生；開啟或回到 App 時比對，有新版就自動重新載入（正在看詳情或面板時改顯示提示條）。 */
-const APP_VERSION="310bfe59b5";
+const APP_VERSION="87eff40bd0";
 function showUpdate(){
   if(document.getElementById("upd"))return;
   const b=document.createElement("div");b.className="upd";b.id="upd";b.setAttribute("role","status");
